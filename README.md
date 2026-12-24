@@ -1,0 +1,11 @@
+# Research Agent Workflow
+
+A living record of how I use AI agents for computational research: what I tried, what I stopped doing, and what I use now. The goal is to get from a research question to auditable evidence with less coordination overhead, not to run as many agents as possible.
+
+- [Current workflow](CURRENT.md): the default setup for new work.
+- [Decision log](decisions/README.md): alternatives, evidence, and what would make me revisit a decision.
+- [Experiment handoff](playbooks/experiment-handoff.md): a reusable template for passing work between agents.
+
+My current default is one accountable execution owner per research project, a separate reviewer when it adds value, and a durable experiment record outside the chat. Use the existing compute scheduler rather than building a second scheduler inside the agent layer. Start with this setup and add tooling only when it removes a specific bottleneck.
+
+The notes describe my experience, not a controlled comparison of tools. A **Proposed** approach is not a result. This public repository contains reusable workflow notes and illustrative examples, not research datasets, unpublished results, credentials, or cluster configuration.
